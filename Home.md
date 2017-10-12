@@ -1,0 +1,2 @@
+# Wiki pro projekt SUCHO
+
