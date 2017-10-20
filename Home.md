@@ -1,0 +1,1 @@
+Přehled systému pro predikci sucha
