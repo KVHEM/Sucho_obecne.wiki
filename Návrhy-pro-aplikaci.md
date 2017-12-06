@@ -1,1 +1,0 @@
-- všude uvádět jednotky (např. u užívání nejsou)
